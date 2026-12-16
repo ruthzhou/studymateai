@@ -97,7 +97,6 @@ GEMINI_MODEL=your_configured_gemini_model
 
 Replace the placeholder values with your own Gemini API credentials and configured model.
 
-**Important:** Never upload your `.env` file or expose your API key publicly.
 
 ### Step 6: Run the application
 
